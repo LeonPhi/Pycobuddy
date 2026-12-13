@@ -13,7 +13,7 @@ import unicodedata
 from dataclasses import dataclass
 
 from ..diagnostics import Certainty, Diagnostic, Fix, Span, Stage
-from .tables import IME_TABLE
+from .tables import IME_TABLE, QUOTE_PAIRS
 
 _STRING_PREFIXES = {"r", "u", "b", "f", "br", "rb", "fr", "rf"}
 
@@ -59,6 +59,31 @@ def _make_diagnostic(line: int, col: int, ch: str) -> Diagnostic:
         details={"found": ch, "suggested": suggested, "codepoint": codepoint, "unicode_name": name},
         fix=Fix(span, ch, suggested),
     )
+
+
+def _wide_string(source: str, i: int):
+    """A string opened with a wide quote: return (findings as (index, quote), where to resume).
+
+    Only the two quote marks are reported. The text between them is left alone.
+    """
+    closers, plain = QUOTE_PAIRS[source[i]]
+    end = source.find("\n", i)
+    end = len(source) if end == -1 else end
+    # Prefer a wide closing quote; accept a plain one (mixed typing) only if there is none.
+    j = next((k for k in range(i + 1, end) if source[k] in closers), -1)
+    if j == -1:
+        j = source.find(plain, i + 1, end)
+    inner = source[i + 1:end if j == -1 else j]
+    if plain in inner:                       # choose a quote that the text does not contain
+        plain = "'" if plain == '"' else '"'
+        if plain in inner:
+            plain = None                     # both kinds inside: report it, but offer no auto-fix
+    marks = [(i, plain)]
+    if j == -1:
+        return marks, end                    # never closed: do not touch the rest of the line
+    if source[j] in IME_TABLE:               # a plain closing quote needs no finding
+        marks.append((j, plain))
+    return marks, j + 1
 
 
 def scan(source: str) -> list[Diagnostic]:
@@ -135,6 +160,20 @@ def scan(source: str) -> list[Diagnostic]:
                 i += 1
                 continue
 
+        if ch in QUOTE_PAIRS:                                # a string typed with wide quotes
+            marks, i = _wide_string(source, i)
+            for index, quote in marks:
+                line = bisect.bisect_right(line_starts, index)
+                col = index - line_starts[line - 1] + 1
+                diag = _make_diagnostic(line, col, source[index])
+                if quote is None:
+                    diag.fix = None
+                else:
+                    diag.details["suggested"] = quote
+                    diag.fix = Fix(diag.span, source[index], quote)
+                findings.append(diag)
+            continue
+                    
         if ch in IME_TABLE:
             line = bisect.bisect_right(line_starts, i)
             col = i - line_starts[line - 1] + 1

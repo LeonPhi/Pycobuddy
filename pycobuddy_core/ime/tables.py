@@ -22,6 +22,7 @@ _PUNCTUATION = {
     "“": '"', "”": '"', "‘": "'", "’": "'",   # curly quotes (word processors, phones)
     "−": "-", "–": "-", "—": "-",             # minus sign, en dash, em dash
     "×": "*", "÷": "/",                       # maths symbols
+    "「": '"', "」": '"', "『": '"', "』": '"',    # CJK corner brackets used as quotes
 }
 
 # Wide or invisible-looking spaces -> an ordinary space
@@ -35,3 +36,11 @@ for _char in _SPACES:
     IME_TABLE[_char] = (" ", "ime.space")
 for _i in range(10):  # full-width digits 0-9
     IME_TABLE[chr(0xFF10 + _i)] = (str(_i), "ime.digit")
+
+    
+# opening quote -> (wide characters that can close it, the plain quote to use)
+QUOTE_PAIRS = {
+    "“": ("”“＂", '"'), "”": ("”“＂", '"'), "＂": ("＂”“", '"'),
+    "‘": ("’‘＇", "'"), "’": ("’‘＇", "'"), "＇": ("＇’‘", "'"),
+    "「": ("」", '"'), "『": ("』", '"'),
+}
