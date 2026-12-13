@@ -8,6 +8,8 @@ Making text-based Python more accessible for EFL / ESL children
 
 **PycoBuddy** is a child-friendly Python environment designed for learners aged 8–12 who speak English as an additional language. Transitioning from block-based coding to text-based Python often stalls when students hit unfamiliar English error messages or silent bugs caused by CJK (Chinese/Japanese) input methods. PycoBuddy removes these language and keyboard barriers at the moment they occur without altering standard Python syntax.
 
+### Video Demo Link: https://www.youtube.com/watch?v=k_RNkQA5TO8
+
 ## Requirements
 - Windows 10/11, Python 3.10+ with tcl/tk (the normal python.org installer).
   
