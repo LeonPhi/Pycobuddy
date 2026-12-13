@@ -13,7 +13,7 @@ Making text-based Python more accessible for EFL / ESL children
   
 ## Installation and Usage
 Two ways:
-### A. Download packaged PyInstaller application in GitHub Releases (recommended)
+### A. Download packaged PyInstaller application in GitHub Releases **(recommended)**
 
 1. Go to "PycoBuddy executable app", download PycobuddyDemo.zip and unzip the file
 2. Double-click PycoBuddyDemo.exe to start the app (*Windows may block the .exe file since there's no author, just click "more information" and continue*)
