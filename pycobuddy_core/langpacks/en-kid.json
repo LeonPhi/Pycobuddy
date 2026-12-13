@@ -1,7 +1,7 @@
 {
   "meta": {"lang": "en-kid", "name": "Kid-Friendly English", "version": 2, "reviewed_by": null},
   "ui": {
-    "app_title": "KICKOFF_PHRASE Code Detective",
+    "app_title": "Code Detective",
     "app_subtitle": "I help you find mistakes in your code!",
     "confirmed_label": "Clue found!",
     "possible_label": "Maybe a clue (I have not run your code yet)",
