@@ -51,7 +51,7 @@ Moving from visual, block-based programming to writing real Python is a major st
 - interpreting English-language tutorials, terminology and error messages;
 - recognizing input-related mistakes, such as full-width spaces or punctuation entered through Chinese or Japanese input methods.
 
-## Key Features of PycoBuddy
+## Key Features of PycoBuddy Demo
 - **Code Detective:** Translates standard Python tracebacks into simple, age-appropriate explanations that show what went wrong, where to look, and how to fix it—without relying on generative AI, as children under 12 are restricted from and unsuitable for using generative AI tools.
 *(The initial error categories are: SyntaxError, IndentationError, NameError, TypeError, ValueError, IndexError, KeyError, ZeroDivisionError)*
 - **IME Detective:** Detects accidental full-width spaces and punctuation from CJK keyboards, highlights their exact locations, and lets learners review suggested fixes rather than silently auto-correcting their code.
@@ -78,7 +78,7 @@ The evidence is strongest when viewed in two layers: UNESCO establishes the wide
 
 Together, these sources support the relevance of the problem PycoBuddy addresses: language can affect access to learning, digital tools should account for linguistic diversity, and programming learners can encounter language- and input-related obstacles. They do **not** prove that PycoBuddy has already improved children's learning outcomes; that requires evaluation with its intended users.
 
-## How it compares
+## How the tools compare
 
 PycoBuddy's focus is child-friendly explanations in three language options, finding supported characters together, and learner-confirmed correction. 
 For IME, Python 3.12 already rejects many full-width characters before running a program and names the character, in English, one error at a time. But it does not explain or provide fixes.
