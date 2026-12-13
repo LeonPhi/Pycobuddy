@@ -16,7 +16,7 @@ Two ways:
 ### A. Download packaged PyInstaller application in GitHub Releases (recommended)
 
 1. Go to "PycoBuddy executable app", download PycobuddyDemo.zip and unzip the file
-2. Double-click PycoBuddyDemo.exe to start the app (*Windows may block the .exe file since there's no author, just continue*)
+2. Double-click PycoBuddyDemo.exe to start the app (*Windows may block the .exe file since there's no author, just clikc "more information" and continue*)
 
 ### B. Download repo ZIP file and unzip
 
