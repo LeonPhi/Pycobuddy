@@ -1,0 +1,333 @@
+{
+  "meta": {
+    "lang": "zh-Hant",
+    "name": "繁體中文",
+    "version": 2,
+    "reviewed_by": null
+  },
+  "ui": {
+    "app_title": "程式小偵探",
+    "app_subtitle": "我來幫你找出程式裡的錯誤！",
+    "confirmed_label": "發現線索！",
+    "possible_label": "可能的線索（程式還沒執行，所以只是提醒）",
+    "runtime_label": "哎呀！程式停下來了",
+    "cheer_label": "太棒了！",
+    "tip_label": "小提示",
+    "note_label": "你可以知道",
+    "where_label": "☞ 看哪裡",
+    "what_label": "❓ 發生什麼事",
+    "try_label": "✨ 可以試試看",
+    "example_bad_label": "✖ 還不對",
+    "example_good_label": "✔ 這樣比較好",
+    "technical_label": "Python 的原話",
+    "btn_new": "新增",
+    "btn_open": "開啟",
+    "btn_save": "儲存",
+    "btn_run": "▶ 執行",
+    "btn_stop": "■ 停止",
+    "btn_clear": "清除",
+    "btn_fix": "✨ 幫我修好",
+    "chk_technical": "顯示 Python 的原話",
+    "btn_bigger": "A+",
+    "btn_smaller": "A−",
+    "lbl_language": "語言",
+    "lbl_code": "我的程式",
+    "lbl_notes": "偵探筆記",
+    "lbl_output": "程式說了什麼",
+    "menu_file": "檔案",
+    "menu_edit": "編輯",
+    "menu_run": "執行",
+    "menu_new": "新增",
+    "menu_open": "開啟...",
+    "menu_examples": "開啟範例",
+    "menu_save": "儲存",
+    "menu_save_as": "另存新檔...",
+    "menu_folder": "顯示我的程式資料夾",
+    "menu_quit": "結束",
+    "menu_undo": "復原",
+    "menu_redo": "取消復原",
+    "menu_cut": "剪下",
+    "menu_copy": "複製",
+    "menu_paste": "貼上",
+    "menu_delete": "刪除",
+    "menu_select_all": "全選",
+    "status_ready": "準備好了！輸入程式，然後按「執行」。",
+    "status_running": "執行中...按「停止」可以結束。",
+    "status_finished": "完成了！",
+    "status_fix_first": "先修好線索，再按一次「執行」。",
+    "status_saved": "已儲存！",
+    "status_opened": "已開啟！",
+    "status_fixed": "修好了！再按一次「執行」試試。",
+    "ask_save_title": "要儲存嗎？",
+    "ask_save_text": "你修改了程式。要先儲存嗎？",
+    "ask_input_title": "你的程式在問問題",
+    "ask_fix_title": "幫我修好",
+    "fix_ask": "我可以幫你修好 {count} 個地方。現在修嗎？（按 Ctrl+Z 可以復原）",
+    "files_go_here": "你的程式建立的檔案會放在：{folder}",
+    "err_open": "抱歉，我打不開那個檔案。",
+    "err_save": "抱歉，我存不了那個檔案。",
+    "err_title": "哎呀",
+    "folder_title": "我的程式資料夾",
+    "dialog_python_files": "Python 檔案",
+    "dialog_all_files": "所有檔案"
+  },
+  "entries": {
+    "generic": {
+      "emoji": "❓",
+      "clue_location": "請看第 {line} 行附近。",
+      "what_happened": "Python 卡住了，沒辦法繼續執行。別擔心，每個寫程式的人都會遇到！",
+      "how_to_investigate": "慢慢讀這一行，一小段一小段檢查。可以打開「顯示 Python 的原話」看看 Python 說了什麼。"
+    },
+    "note.syntax_first": {
+      "emoji": "☞",
+      "clue_location": "請看有紅色標記的那些行。",
+      "what_happened": "Python 會先把整個程式的「文法」檢查一遍，才開始一行一行執行。它找到了線索，所以你的程式一行都還沒有執行。",
+      "how_to_investigate": "先修好紅色的線索再執行。修好之後，Python 可能還會找到其他線索，這很正常！"
+    },
+    "note.stopped_at_first_error": {
+      "emoji": "☞",
+      "clue_location": "請看 Python 停下來的那一行。",
+      "what_happened": "Python 會照順序一行一行執行，遇到第一個問題就會停下來。後面的行還沒有執行。",
+      "how_to_investigate": "先修好這一個，再按一次「執行」。之後可能會出現新的線索，那表示你越來越接近了！"
+    },
+    "note.turtle_done": {
+      "emoji": "★",
+      "clue_location": "請看海龜程式的最後一行。",
+      "what_happened": "海龜畫完圖，視窗就馬上關起來了，你可能會來不及看到你的圖畫！",
+      "how_to_investigate": "在最後一行加上 turtle.done()。這樣視窗就會一直開著，直到你自己關掉。",
+      "example_good": "turtle.done()"
+    },
+    "note.no_problems": {
+      "emoji": "★",
+      "clue_location": "沒有需要看的地方。",
+      "what_happened": "我把你的程式從頭到尾讀了一遍，沒有發現線索。看起來很棒！",
+      "how_to_investigate": "按「執行」看看你的程式會做什麼。"
+    },
+    "note.run_ok": {
+      "emoji": "★",
+      "clue_location": "沒有需要修的地方。",
+      "what_happened": "你的程式一路執行到最後，沒有任何問題。偵探工作做得真好！",
+      "how_to_investigate": "試著改一點東西，再執行一次。會發生什麼事呢？"
+    },
+    "note.stopped": {
+      "emoji": "☞",
+      "clue_location": "沒有需要修的地方。",
+      "what_happened": "你按了「停止」，所以程式提早結束了。",
+      "how_to_investigate": "想改的話就改一改，準備好了再按「執行」。"
+    },
+    "note.closed": {
+      "emoji": "☞",
+      "clue_location": "沒有需要修的地方。",
+      "what_happened": "你關掉了程式的視窗，所以程式結束了。",
+      "how_to_investigate": "按「執行」可以再開始一次。"
+    },
+    "ime.punctuation": {
+      "emoji": "⌨",
+      "clue_location": "第 {line} 行，第 {col} 個字元。",
+      "what_happened": "好狡猾！這個「{found}」看起來像「{suggested}」，其實是寬寬的「長得很像」的字元。當輸入法在中文或日文模式時，就會不小心打出來。Python 只認得瘦瘦的「{suggested}」。",
+      "how_to_investigate": "把它換成「{suggested}」。小提醒：寫程式前先把輸入法切換成英文模式。也可以按「幫我修好」！",
+      "example_bad": "{found}",
+      "example_good": "{suggested}"
+    },
+    "ime.space": {
+      "emoji": "⌨",
+      "clue_location": "第 {line} 行，第 {col} 個字元。",
+      "what_happened": "發現一個狡猾的空格！它看起來像普通空格，其實是特別寬或看不見的空格（{unicode_name}）。Python 不認得它。",
+      "how_to_investigate": "把它刪掉，在英文模式下重新按空白鍵。也可以按「幫我修好」！"
+    },
+    "ime.digit": {
+      "emoji": "⌨",
+      "clue_location": "第 {line} 行，第 {col} 個字元。",
+      "what_happened": "這個數字「{found}」是寬寬胖胖的數字。Python 只認得瘦瘦的數字，例如「{suggested}」。",
+      "how_to_investigate": "把它換成「{suggested}」。打數字時請用英文模式。也可以按「幫我修好」！",
+      "example_bad": "{found}",
+      "example_good": "{suggested}"
+    },
+    "ime.unknown_char": {
+      "emoji": "❓",
+      "clue_location": "第 {line} 行，第 {col} 個字元。",
+      "what_happened": "Python 不認得這個字元「{found}」（{unicode_name}，{codepoint}），所以不能把它寫在程式裡。",
+      "how_to_investigate": "把它刪掉，在英文模式下重新輸入。如果它是訊息的一部分，就放在引號裡，像 \"這樣\"。"
+    },
+    "SyntaxError.generic": {
+      "emoji": "✎",
+      "clue_location": "請看第 {line} 行，還有它的上一行。",
+      "what_happened": "Python 看不懂這一行。有些地方的寫法是 Python 還不認得的。",
+      "how_to_investigate": "檢查括號、引號、冒號和逗號。拿它跟一行可以正常運作的程式比一比。"
+    },
+    "SyntaxError.duplicate_argument": {
+      "emoji": "✎",
+      "clue_location": "請看第 {line} 行，def 後面的括號裡面。",
+      "what_happened": "你在同一個括號裡用了兩次「{name}」。括號裡的每個名字都要不一樣，例如 (x, y)。",
+      "how_to_investigate": "把其中一個「{name}」改成別的名字，然後再按一次「執行」。",
+      "example_bad": "def foo(x, x):",
+      "example_good": "def foo(x, y):"
+    },
+    "SyntaxError.outside_function": {
+      "emoji": "✎",
+      "clue_location": "請看第 {line} 行的「{keyword}」。",
+      "what_happened": "「{keyword}」只能用在函式裡面，也就是用 def 開頭的區塊。但是它現在孤零零地站在外面。",
+      "how_to_investigate": "把這一行放進 def 區塊裡，或是把它刪掉。",
+      "example_bad": "return 5",
+      "example_good": "def five():\n    return 5"
+    },
+    "SyntaxError.outside_loop": {
+      "emoji": "✎",
+      "clue_location": "請看第 {line} 行的「{keyword}」。",
+      "what_happened": "「{keyword}」只能用在迴圈裡面，也就是 for 或 while 區塊。但是它現在孤零零地站在外面。",
+      "how_to_investigate": "把它移到迴圈裡面，或是把它刪掉。",
+      "example_bad": "break",
+      "example_good": "while True:\n    break"
+    },
+    "SyntaxError.py2_print": {
+      "emoji": "✎",
+      "clue_location": "請看第 {line} 行的 print。",
+      "what_happened": "在 Python 3 裡，print 是一個函式，所以要把想顯示的東西放進圓括號裡。",
+      "how_to_investigate": "寫成 print( ... ) 的樣子，像 print('hello')。",
+      "example_bad": "print 'hi'",
+      "example_good": "print('hi')"
+    },
+    "SyntaxError.assign_in_condition": {
+      "emoji": "✎",
+      "clue_location": "請看第 {line} 行，也就是 if 或 while 那一行。",
+      "what_happened": "一個「=」是把值放進名字裡。如果要問「這兩個一樣嗎？」，要用兩個等號「==」。",
+      "how_to_investigate": "把那一行的「=」改成「==」。",
+      "example_bad": "if x = 1:",
+      "example_good": "if x == 1:"
+    },
+    "SyntaxError.missing_colon": {
+      "emoji": "✎",
+      "clue_location": "請看第 {line} 行的結尾。",
+      "what_happened": "用 if、for、while 或 def 開頭的行，結尾一定要有冒號「:」。這裡少了一個。",
+      "how_to_investigate": "在這一行的最後面加上「:」。",
+      "example_bad": "if x == 1",
+      "example_good": "if x == 1:"
+    },
+    "SyntaxError.unclosed_bracket": {
+      "emoji": "✎",
+      "clue_location": "請看第 {line} 行。那裡打開了一個「{bracket}」。",
+      "what_happened": "你打開了一個括號「{bracket}」，卻沒有把它關起來。括號最喜歡成雙成對了！",
+      "how_to_investigate": "找出它應該結束的地方，補上對應的右括號。數一數左括號和右括號各有幾個。",
+      "example_bad": "print(1 + 2",
+      "example_good": "print(1 + 2)"
+    },
+    "SyntaxError.bracket_mismatch": {
+      "emoji": "✎",
+      "clue_location": "請看第 {line} 行的括號「{bracket}」。",
+      "what_happened": "這個括號「{bracket}」和前面打開的括號不是同一種。",
+      "how_to_investigate": "檢查每個左括號 ( [ { 都有同一種的右括號 ) ] }。",
+      "example_bad": "x = (1]",
+      "example_good": "x = (1)"
+    },
+    "SyntaxError.unterminated_string": {
+      "emoji": "✎",
+      "clue_location": "請看第 {line} 行。",
+      "what_happened": "有一段文字用引號開頭，卻沒有用同樣的引號結尾。",
+      "how_to_investigate": "在文字的最後補上缺少的引號。頭尾要用同一種引號。",
+      "example_bad": "print('hi)",
+      "example_good": "print('hi')"
+    },
+    "SyntaxError.unexpected_indent": {
+      "emoji": "✎",
+      "clue_location": "請看第 {line} 行。",
+      "what_happened": "這一行往右縮排（推進去）得比 Python 預期的還要多。",
+      "how_to_investigate": "把這一行開頭多的空格刪掉，讓它和上一行對齊。",
+      "example_bad": "x = 1\n    y = 2",
+      "example_good": "x = 1\ny = 2"
+    },
+    "SyntaxError.expected_indent": {
+      "emoji": "✎",
+      "clue_location": "請看第 {line} 行。它的上一行是以冒號結尾的。",
+      "what_happened": "在以冒號結尾的那一行後面，Python 希望下一行要往右縮排（推進去）。",
+      "how_to_investigate": "在這一行的開頭加上 4 個空格。屬於同一組的行要排整齊。",
+      "example_bad": "if True:\nprint(1)",
+      "example_good": "if True:\n    print(1)"
+    },
+    "SyntaxError.unindent_mismatch": {
+      "emoji": "✎",
+      "clue_location": "請看第 {line} 行。",
+      "what_happened": "這一行縮排的空格數和旁邊的行不一樣，所以 Python 不知道它屬於哪一組。",
+      "how_to_investigate": "同一個區塊裡的每一行，縮排的空格數要一樣。常用的是 4 個空格。",
+      "example_bad": "if True:\n    x = 1\n  y = 2",
+      "example_good": "if True:\n    x = 1\n    y = 2"
+    },
+    "SyntaxError.tab_mix": {
+      "emoji": "✎",
+      "clue_location": "請看第 {line} 行。",
+      "what_happened": "有些行是用 Tab 鍵縮排，有些是用空格。Python 不能把兩種混在一起用。",
+      "how_to_investigate": "行首只用空格。空格是最安全的選擇。"
+    },
+    "NameError.undefined_name": {
+      "emoji": "⚠",
+      "clue_location": "請看第 {line} 行的「{name}」。",
+      "what_happened": "你寫了「{name}」，但是 Python 找不到叫這個名字的東西。你是不是想寫「{suggestion}」？",
+      "how_to_investigate": "檢查拼字。你有沒有先建立「{name}」再使用它？",
+      "example_bad": "{name}",
+      "example_good": "{suggestion}"
+    },
+    "NameError.undefined_name_plain": {
+      "emoji": "⚠",
+      "clue_location": "請看第 {line} 行的「{name}」。",
+      "what_happened": "你寫了「{name}」，但是 Python 找不到叫這個名字的東西。",
+      "how_to_investigate": "檢查拼字，並且先建立「{name}」（給它一個值）再使用它。"
+    },
+    "TypeError.concat_str": {
+      "emoji": "⚠",
+      "clue_location": "請看第 {line} 行，用「+」把文字接起來的地方。",
+      "what_happened": "你想把文字和「{other}」類型的東西加在一起。Python 沒辦法直接把它們黏起來。",
+      "how_to_investigate": "用 str(...) 把它變成文字。或是在 print 裡用逗號把它們分開。",
+      "example_bad": "'age: ' + 10",
+      "example_good": "'age: ' + str(10)"
+    },
+    "TypeError.bad_operands": {
+      "emoji": "⚠",
+      "clue_location": "請看第 {line} 行的「{op}」。",
+      "what_happened": "你把「{op}」用在「{left}」類型和「{right}」類型的東西上。Python 不知道怎麼做。",
+      "how_to_investigate": "檢查兩邊各是什麼種類的值。用 int(...) 或 str(...) 把它們變成同一種。"
+    },
+    "TypeError.not_callable": {
+      "emoji": "⚠",
+      "clue_location": "請看第 {line} 行，名字後面接著圓括號的地方。",
+      "what_happened": "你在「{type}」類型的東西後面加了圓括號，把它當成函式來用。但是「{type}」不能被呼叫。",
+      "how_to_investigate": "檢查是不是有變數取了和函式一樣的名字，或是括號前面少了運算符號。"
+    },
+    "TypeError.arg_count": {
+      "emoji": "⚠",
+      "clue_location": "請看第 {line} 行，呼叫「{func}」的地方。",
+      "what_happened": "函式「{func}」收到的值的數量，和它設計時要收的不一樣。",
+      "how_to_investigate": "數一數呼叫「{func}」時括號裡有幾個值，再和 def 那一行比一比。"
+    },
+    "ValueError.invalid_number": {
+      "emoji": "⚠",
+      "clue_location": "請看第 {line} 行的 {func}(...)。",
+      "what_happened": "Python 想用 {func}() 把 {value} 變成數字，但是它看起來不像數字。",
+      "how_to_investigate": "檢查你交給 {func}() 的文字。只有像 5 或 3.2 這樣的東西才行。",
+      "example_bad": "int('abc')",
+      "example_good": "int('42')"
+    },
+    "IndexError.out_of_range": {
+      "emoji": "⚠",
+      "clue_location": "請看第 {line} 行的方括號 [ ]。",
+      "what_happened": "你要的項目編號不在清單（或文字）裡。這個數字太大了。",
+      "how_to_investigate": "計數是從 0 開始的。有 3 個項目的清單，位置是 0、1、2。檢查一下 len(你的清單)。",
+      "example_bad": "[1, 2, 3][3]",
+      "example_good": "[1, 2, 3][2]"
+    },
+    "KeyError.missing_key": {
+      "emoji": "⚠",
+      "clue_location": "請看第 {line} 行的方括號 [ ]。",
+      "what_happened": "你在字典裡找鑰匙（key）{key}，但是字典裡沒有它。",
+      "how_to_investigate": "檢查鑰匙的拼字，也要確定它已經先被加進字典裡。",
+      "example_bad": "d = {'a': 1}\nd['b']",
+      "example_good": "d = {'a': 1}\nd['a']"
+    },
+    "ZeroDivisionError.divide": {
+      "emoji": "⚠",
+      "clue_location": "請看第 {line} 行的「/」或「%」符號。",
+      "what_happened": "你把一個數字除以零。數學做不到，Python 也做不到！",
+      "how_to_investigate": "檢查哪個值是 0。除之前可以先用 if 檢查。",
+      "example_bad": "10 / 0",
+      "example_good": "10 / 2"
+    }
+  }
+}

@@ -1,0 +1,333 @@
+{
+  "meta": {
+    "lang": "ja",
+    "name": "日本語",
+    "version": 2,
+    "reviewed_by": null
+  },
+  "ui": {
+    "app_title": "コードたんてい",
+    "app_subtitle": "プログラムのまちがいを見つけるよ！",
+    "confirmed_label": "手がかり発見！",
+    "possible_label": "もしかしたら手がかり（まだ実行していないので、お知らせです）",
+    "runtime_label": "あれれ！プログラムが止まったよ",
+    "cheer_label": "やったね！",
+    "tip_label": "ヒント",
+    "note_label": "知っておこう",
+    "where_label": "☞ 見る場所",
+    "what_label": "❓ 何が起きたの？",
+    "try_label": "✨ ためしてみよう",
+    "example_bad_label": "✖ おしい",
+    "example_good_label": "✔ こうすると良いよ",
+    "technical_label": "Python のことば",
+    "btn_new": "新規",
+    "btn_open": "開く",
+    "btn_save": "保存",
+    "btn_run": "▶ 実行",
+    "btn_stop": "■ 止める",
+    "btn_clear": "消す",
+    "btn_fix": "✨ なおして！",
+    "chk_technical": "Python のことばを見る",
+    "btn_bigger": "A+",
+    "btn_smaller": "A−",
+    "lbl_language": "言語",
+    "lbl_code": "わたしのコード",
+    "lbl_notes": "たんていメモ",
+    "lbl_output": "プログラムの出力",
+    "menu_file": "ファイル",
+    "menu_edit": "編集",
+    "menu_run": "実行",
+    "menu_new": "新規",
+    "menu_open": "開く...",
+    "menu_examples": "サンプルを開く",
+    "menu_save": "保存",
+    "menu_save_as": "名前をつけて保存...",
+    "menu_folder": "わたしのフォルダを見る",
+    "menu_quit": "終了",
+    "menu_undo": "元に戻す",
+    "menu_redo": "やり直す",
+    "menu_cut": "切り取り",
+    "menu_copy": "コピー",
+    "menu_paste": "貼り付け",
+    "menu_delete": "削除",
+    "menu_select_all": "すべて選択",
+    "status_ready": "じゅんびOK！コードを書いて「実行」を押してね。",
+    "status_running": "実行中...「止める」で終わらせられるよ。",
+    "status_finished": "おわったよ！",
+    "status_fix_first": "先に手がかりを直して、もう一度「実行」を押してね。",
+    "status_saved": "保存したよ！",
+    "status_opened": "開いたよ！",
+    "status_fixed": "直したよ！もう一度「実行」を押してね。",
+    "ask_save_title": "保存する？",
+    "ask_save_text": "コードが変わっています。先に保存しますか？",
+    "ask_input_title": "プログラムが聞いているよ",
+    "ask_fix_title": "なおして！",
+    "fix_ask": "{count} 個所を直せます。今、直しますか？（Ctrl+Z で元に戻せます）",
+    "files_go_here": "プログラムが作るファイルはここに入るよ：{folder}",
+    "err_open": "ごめんね、そのファイルを開けませんでした。",
+    "err_save": "ごめんね、そのファイルを保存できませんでした。",
+    "err_title": "あれれ",
+    "folder_title": "わたしのフォルダ",
+    "dialog_python_files": "Python ファイル",
+    "dialog_all_files": "すべてのファイル"
+  },
+  "entries": {
+    "generic": {
+      "emoji": "❓",
+      "clue_location": "{line} 行目のあたりを見てみよう。",
+      "what_happened": "Python が止まってしまいました。だいじょうぶ、だれでも経験することだよ！",
+      "how_to_investigate": "その行を少しずつ読んでみよう。「Python のことばを見る」をオンにすると Python の言葉も見られます。"
+    },
+    "note.syntax_first": {
+      "emoji": "☞",
+      "clue_location": "赤いしるしのついた行を見てみよう。",
+      "what_happened": "Python は、プログラムを動かす前に全体の「文法」を調べます。手がかりが見つかったので、まだどの行も実行されていません。",
+      "how_to_investigate": "まず赤い手がかりを直してから、もう一度実行しよう。直したあとで、ほかの手がかりが見つかることもあるよ。"
+    },
+    "note.stopped_at_first_error": {
+      "emoji": "☞",
+      "clue_location": "Python が止まった行を見てみよう。",
+      "what_happened": "Python は行を順番に実行して、最初の問題で止まります。そのあとの行はまだ実行されていません。",
+      "how_to_investigate": "まずこの問題を直して、もう一度「実行」を押そう。あとで新しい手がかりが出るかもしれないけど、それは正解に近づいている証拠だよ！"
+    },
+    "note.turtle_done": {
+      "emoji": "★",
+      "clue_location": "タートルのプログラムの、いちばん最後の行を見てみよう。",
+      "what_happened": "絵がかけ終わるとすぐにタートルの窓が閉じてしまうので、絵を見のがしてしまうかもしれません！",
+      "how_to_investigate": "いちばん最後の行に turtle.done() を足そう。そうすると、自分で閉じるまで窓が開いたままになるよ。",
+      "example_good": "turtle.done()"
+    },
+    "note.no_problems": {
+      "emoji": "★",
+      "clue_location": "見るところはありません。",
+      "what_happened": "コードを全部読んだけど、手がかりは見つかりませんでした。いい感じだね！",
+      "how_to_investigate": "「実行」を押して、プログラムが何をするか見てみよう。"
+    },
+    "note.run_ok": {
+      "emoji": "★",
+      "clue_location": "直すところはありません。",
+      "what_happened": "プログラムは最後まで問題なく動きました。たんていのお仕事、バッチリだね！",
+      "how_to_investigate": "何か変えて、もう一度実行してみよう。どうなるかな？"
+    },
+    "note.stopped": {
+      "emoji": "☞",
+      "clue_location": "直すところはありません。",
+      "what_happened": "「止める」を押したので、プログラムは途中で終わりました。",
+      "how_to_investigate": "変えたいところがあれば直して、準備ができたら「実行」を押してね。"
+    },
+    "note.closed": {
+      "emoji": "☞",
+      "clue_location": "直すところはありません。",
+      "what_happened": "プログラムの窓を閉じたので、プログラムは終わりました。",
+      "how_to_investigate": "「実行」を押すと、もう一度始められるよ。"
+    },
+    "ime.punctuation": {
+      "emoji": "⌨",
+      "clue_location": "{line} 行目の {col} 文字目です。",
+      "what_happened": "いたずら者だね！この「{found}」は「{suggested}」にそっくりですが、はばの広い別の文字です。入力が中国語や日本語モードのときに出てしまいます。Python は細い「{suggested}」しか知りません。",
+      "how_to_investigate": "「{suggested}」に直そう。ヒント：コードを書くときは入力を英数モードにしましょう。「なおして！」ボタンでも直せるよ。",
+      "example_bad": "{found}",
+      "example_good": "{suggested}"
+    },
+    "ime.space": {
+      "emoji": "⌨",
+      "clue_location": "{line} 行目の {col} 文字目です。",
+      "what_happened": "いたずらスペースを見つけたよ！ふつうのスペースに見えるけど、じつは広い、または見えない特別なスペース（{unicode_name}）です。Python は知りません。",
+      "how_to_investigate": "それを消して、英数モードでスペースキーを押し直そう。「なおして！」ボタンでも直せるよ。"
+    },
+    "ime.digit": {
+      "emoji": "⌨",
+      "clue_location": "{line} 行目の {col} 文字目です。",
+      "what_happened": "この数字「{found}」は、はばの広い太った数字です。Python は「{suggested}」のような細い数字しか知りません。",
+      "how_to_investigate": "「{suggested}」に直そう。数字を打つときは英数モードにしてね。「なおして！」ボタンでも直せるよ。",
+      "example_bad": "{found}",
+      "example_good": "{suggested}"
+    },
+    "ime.unknown_char": {
+      "emoji": "❓",
+      "clue_location": "{line} 行目の {col} 文字目です。",
+      "what_happened": "Python は「{found}」（{unicode_name}、{codepoint}）という文字を知らないので、コードの中では使えません。",
+      "how_to_investigate": "それを消して、英数モードで打ち直そう。メッセージの一部なら、\"こんなふうに\" 引用符の中に入れてね。"
+    },
+    "SyntaxError.generic": {
+      "emoji": "✎",
+      "clue_location": "{line} 行目と、そのひとつ前の行を見てみよう。",
+      "what_happened": "Python はこの行が分かりませんでした。Python がまだ知らない書き方になっているところがあります。",
+      "how_to_investigate": "かっこ、引用符、コロン、カンマを確かめよう。ちゃんと動く行と見くらべてみてね。"
+    },
+    "SyntaxError.duplicate_argument": {
+      "emoji": "✎",
+      "clue_location": "{line} 行目の、def のあとのかっこの中を見てみよう。",
+      "what_happened": "同じかっこの中で「{name}」を 2 回使っています。かっこの中の名前は、それぞれ違うものにする必要があります。たとえば (x, y) のように。",
+      "how_to_investigate": "どちらかの「{name}」を別の名前に変えて、もう一度実行してみよう。",
+      "example_bad": "def foo(x, x):",
+      "example_good": "def foo(x, y):"
+    },
+    "SyntaxError.outside_function": {
+      "emoji": "✎",
+      "clue_location": "{line} 行目の「{keyword}」を見てみよう。",
+      "what_happened": "「{keyword}」は関数の中、つまり def で始まるかたまりの中でしか使えません。ここではひとりぼっちになっています。",
+      "how_to_investigate": "この行を def のかたまりの中に入れるか、消してみよう。",
+      "example_bad": "return 5",
+      "example_good": "def five():\n    return 5"
+    },
+    "SyntaxError.outside_loop": {
+      "emoji": "✎",
+      "clue_location": "{line} 行目の「{keyword}」を見てみよう。",
+      "what_happened": "「{keyword}」はくり返し、つまり for や while のかたまりの中でしか使えません。ここではひとりぼっちになっています。",
+      "how_to_investigate": "くり返しの中に移すか、消してみよう。",
+      "example_bad": "break",
+      "example_good": "while True:\n    break"
+    },
+    "SyntaxError.py2_print": {
+      "emoji": "✎",
+      "clue_location": "{line} 行目の print を見てみよう。",
+      "what_happened": "Python 3 では print は関数なので、見せたいものを丸いかっこで囲む必要があります。",
+      "how_to_investigate": "print( ... ) のようにかっこをつけて書こう。たとえば print('hello') だよ。",
+      "example_bad": "print 'hi'",
+      "example_good": "print('hi')"
+    },
+    "SyntaxError.assign_in_condition": {
+      "emoji": "✎",
+      "clue_location": "{line} 行目の、if か while の行を見てみよう。",
+      "what_happened": "「=」ひとつは、名前に値を入れるという意味です。「同じかな？」とたずねるときは、イコール 2 つの「==」を使います。",
+      "how_to_investigate": "その行の「=」を「==」に変えよう。",
+      "example_bad": "if x = 1:",
+      "example_good": "if x == 1:"
+    },
+    "SyntaxError.missing_colon": {
+      "emoji": "✎",
+      "clue_location": "{line} 行目のおわりを見てみよう。",
+      "what_happened": "if、for、while、def で始まる行は、さいごにコロン「:」が必要です。ここには足りません。",
+      "how_to_investigate": "行のいちばん後ろに「:」を足そう。",
+      "example_bad": "if x == 1",
+      "example_good": "if x == 1:"
+    },
+    "SyntaxError.unclosed_bracket": {
+      "emoji": "✎",
+      "clue_location": "{line} 行目を見てみよう。ここで「{bracket}」が開かれています。",
+      "what_happened": "かっこ「{bracket}」を開いたのに、閉じていません。かっこはペアが大好きだよ！",
+      "how_to_investigate": "どこで終わるはずか見つけて、対応する閉じかっこを足そう。開きかっこと閉じかっこの数を数えてみてね。",
+      "example_bad": "print(1 + 2",
+      "example_good": "print(1 + 2)"
+    },
+    "SyntaxError.bracket_mismatch": {
+      "emoji": "✎",
+      "clue_location": "{line} 行目のかっこ「{bracket}」を見てみよう。",
+      "what_happened": "このかっこ「{bracket}」は、前に開かれたかっこと種類が合っていません。",
+      "how_to_investigate": "開きかっこ ( [ { には、同じ種類の閉じかっこ ) ] } がペアになっているか確かめよう。",
+      "example_bad": "x = (1]",
+      "example_good": "x = (1)"
+    },
+    "SyntaxError.unterminated_string": {
+      "emoji": "✎",
+      "clue_location": "{line} 行目を見てみよう。",
+      "what_happened": "文字が引用符で始まっているのに、同じ引用符で終わっていません。",
+      "how_to_investigate": "文字のさいごに足りない引用符を足そう。はじめとおわりは同じ種類の引用符にしてね。",
+      "example_bad": "print('hi)",
+      "example_good": "print('hi')"
+    },
+    "SyntaxError.unexpected_indent": {
+      "emoji": "✎",
+      "clue_location": "{line} 行目を見てみよう。",
+      "what_happened": "この行は、Python が思っているよりも右に下げられて（字下げされて）います。",
+      "how_to_investigate": "行のはじめのよけいなスペースを消して、上の行とそろえよう。",
+      "example_bad": "x = 1\n    y = 2",
+      "example_good": "x = 1\ny = 2"
+    },
+    "SyntaxError.expected_indent": {
+      "emoji": "✎",
+      "clue_location": "{line} 行目を見てみよう。ひとつ上の行はコロンで終わっています。",
+      "what_happened": "コロンで終わる行のつぎの行は、右に下げる（字下げする）ものだと Python は考えます。",
+      "how_to_investigate": "行のはじめにスペースを 4 つ足そう。同じなかまの行はきれいにそろえるよ。",
+      "example_bad": "if True:\nprint(1)",
+      "example_good": "if True:\n    print(1)"
+    },
+    "SyntaxError.unindent_mismatch": {
+      "emoji": "✎",
+      "clue_location": "{line} 行目を見てみよう。",
+      "what_happened": "この行はまわりの行と字下げの量がちがうので、Python はどのかたまりの行か分かりません。",
+      "how_to_investigate": "同じかたまりの行は、同じ数のスペースにしよう。スペース 4 つがよく使われるよ。",
+      "example_bad": "if True:\n    x = 1\n  y = 2",
+      "example_good": "if True:\n    x = 1\n    y = 2"
+    },
+    "SyntaxError.tab_mix": {
+      "emoji": "✎",
+      "clue_location": "{line} 行目を見てみよう。",
+      "what_happened": "字下げに Tab キーを使った行と、スペースを使った行が混ざっています。Python は両方を混ぜて使えません。",
+      "how_to_investigate": "行のはじめにはスペースだけを使おう。スペースがいちばん安全だよ。"
+    },
+    "NameError.undefined_name": {
+      "emoji": "⚠",
+      "clue_location": "{line} 行目の「{name}」を見てみよう。",
+      "what_happened": "「{name}」と書いたけれど、Python はその名前のものを見つけられません。「{suggestion}」と書きたかったのかな？",
+      "how_to_investigate": "つづりを確かめよう。「{name}」を使う前に作りましたか？",
+      "example_bad": "{name}",
+      "example_good": "{suggestion}"
+    },
+    "NameError.undefined_name_plain": {
+      "emoji": "⚠",
+      "clue_location": "{line} 行目の「{name}」を見てみよう。",
+      "what_happened": "「{name}」と書いたけれど、Python はその名前のものを見つけられません。",
+      "how_to_investigate": "つづりを確かめて、「{name}」を使う前に作って（値を入れて）おこう。"
+    },
+    "TypeError.concat_str": {
+      "emoji": "⚠",
+      "clue_location": "{line} 行目の、「+」で文字をつなげているところを見てみよう。",
+      "what_happened": "文字と「{other}」型のものを足そうとしました。Python はそのままではくっつけられません。",
+      "how_to_investigate": "str(...) で文字にしよう。または print の中でカンマを使って分けてもいいよ。",
+      "example_bad": "'age: ' + 10",
+      "example_good": "'age: ' + str(10)"
+    },
+    "TypeError.bad_operands": {
+      "emoji": "⚠",
+      "clue_location": "{line} 行目の「{op}」を見てみよう。",
+      "what_happened": "「{op}」を「{left}」型と「{right}」型のものに使いました。Python はそのやり方を知りません。",
+      "how_to_investigate": "両側にどんな種類の値があるか確かめよう。int(...) や str(...) で同じ種類にそろえてね。"
+    },
+    "TypeError.not_callable": {
+      "emoji": "⚠",
+      "clue_location": "{line} 行目の、名前のあとに丸いかっこがあるところを見てみよう。",
+      "what_happened": "「{type}」型のものに丸いかっこをつけて、関数のように使いました。でも「{type}」は呼び出せません。",
+      "how_to_investigate": "関数と同じ名前の変数がないか、かっこの前に記号が足りなくないか確かめよう。"
+    },
+    "TypeError.arg_count": {
+      "emoji": "⚠",
+      "clue_location": "{line} 行目の「{func}」を呼び出しているところを見てみよう。",
+      "what_happened": "関数「{func}」に、受け取れる数とちがう数の値が渡されました。",
+      "how_to_investigate": "「{func}」を呼ぶときのかっこの中の値を数えて、def の行と見くらべよう。"
+    },
+    "ValueError.invalid_number": {
+      "emoji": "⚠",
+      "clue_location": "{line} 行目の {func}(...) を見てみよう。",
+      "what_happened": "Python は {func}() で {value} を数字にしようとしましたが、数字には見えません。",
+      "how_to_investigate": "{func}() に渡す文字を確かめよう。5 や 3.2 のようなものだけが使えるよ。",
+      "example_bad": "int('abc')",
+      "example_good": "int('42')"
+    },
+    "IndexError.out_of_range": {
+      "emoji": "⚠",
+      "clue_location": "{line} 行目の四角いかっこ [ ] を見てみよう。",
+      "what_happened": "リスト（または文字）にない番号のものを取り出そうとしました。番号が大きすぎます。",
+      "how_to_investigate": "数えるのは 0 から始まるよ。3 こ入ったリストの場所は 0、1、2 です。len(あなたのリスト) を確かめよう。",
+      "example_bad": "[1, 2, 3][3]",
+      "example_good": "[1, 2, 3][2]"
+    },
+    "KeyError.missing_key": {
+      "emoji": "⚠",
+      "clue_location": "{line} 行目の四角いかっこ [ ] を見てみよう。",
+      "what_happened": "辞書の中でキー {key} をさがしましたが、見つかりません。",
+      "how_to_investigate": "キーのつづりを確かめよう。先に辞書に入れてあるかも見てね。",
+      "example_bad": "d = {'a': 1}\nd['b']",
+      "example_good": "d = {'a': 1}\nd['a']"
+    },
+    "ZeroDivisionError.divide": {
+      "emoji": "⚠",
+      "clue_location": "{line} 行目の「/」か「%」を見てみよう。",
+      "what_happened": "数を 0 でわりました。算数でもできないし、Python にもできません！",
+      "how_to_investigate": "どの値が 0 か確かめよう。わる前に if で調べることもできるよ。",
+      "example_bad": "10 / 0",
+      "example_good": "10 / 2"
+    }
+  }
+}
