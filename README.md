@@ -16,6 +16,21 @@ Moving from visual, block-based programming to writing real Python is a major st
 
 The evidence is strongest when viewed in two layers: UNESCO establishes the wider educational and digital-inclusion context; programming-education studies document barriers closer to PycoBuddy's specific use case.
 
+### UNESCO: multilingual education and digital inclusion
+
+- **Language access is a global education issue:** UNESCO's *Languages matter: Global guidance on multilingual education* reports that more than a quarter of a billion learners lack access to education in a language they understand fluently. This supports the broader principle that language comprehension matters for educational access. It is a global education statistic—not a count of children learning Python. [UNESCO (2025), *Languages matter*](https://www.unesco.org/en/articles/languages-matter-global-guidance-multilingual-education)
+- **Language affects learning opportunities:** UNESCO's Global Education Monitoring (GEM) Report summarizes evidence that millions of learners are taught in languages they do not understand. Its analysis of 2021 PIRLS data found that, in upper-middle- and high-income countries, Grade 4 students who spoke the language of instruction at home were 14% more likely to reach minimum reading proficiency than those who did not. This is evidence about school-language and reading outcomes, not programming outcomes. [UNESCO GEM Report, *Language of instruction in education*](https://www.unesco.org/gem-report/en/language)
+- **Digital spaces also need multilingual support:** UNESCO's *Global Roadmap for Multilingualism in the Digital Era* calls for languages to be more equitably represented and supported across digital platforms, including through language technologies. This provides a policy-level rationale for designing digital learning tools that take linguistic diversity seriously. It does not specifically evaluate Python editors or PycoBuddy. [UNESCO (2025), *Global Roadmap for Multilingualism in the Digital Era*](https://www.unesco.org/en/global-roadmap-multilingualism)
+
+### Programming-specific research
+
+- **Language barriers in programming education:** Guo's CHI 2018 survey gathered responses from **840 participants across 86 countries and 74 native languages**. Respondents described difficulties involving instructional materials, technical communication, and reading and writing code. [Guo (2018), CHI](https://pg.ucsd.edu/publications/non-native-english-speakers-learning-programming_CHI-2018.pdf)
+- **Language and programming understanding are not the same skill:** Research on multilingual prompting reports that non-native English learners may be able to engage with programming tasks in their native languages while still facing difficulties with English terminology. [Prather et al. (2025), ACE](https://juholeinonen.com/assets/pdf/prather2025breaking.pdf)
+- **Localized programming terms can create comprehension challenges:** A study of Chinese Scratch keywords examined how translated terms affect learners' understanding of a non-English programming environment. [Wang et al. (2025), CHI](https://hcirxiv.org/2025.chi.363/)
+- **CJK punctuation can cause real Python errors:** Research on learning from programming errors identifies Chinese punctuation as a source of Python syntax/character errors. [Zhou, Wang & Qian (2021)](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.768962/full)
+
+Together, these sources support the relevance of the problem PycoBuddy addresses: language can affect access to learning, digital tools should account for linguistic diversity, and programming learners can encounter language- and input-related obstacles. They do **not** prove that PycoBuddy has already improved children's learning outcomes; that requires evaluation with its intended users.
+
 ## How it compares
 
 PycoBuddy's focus is child-friendly explanations in three language options, finding supported characters together, and learner-confirmed correction. 
@@ -23,16 +38,10 @@ For IME, Python 3.12 already rejects many full-width characters before running a
 
 "Not reviewed" means we did not check the feature. It does not mean the product lacks it.
 
-| Tool | Main role | Beginner error help | Full-width input |
-|---|---|---|---|
-| Standard Python | General-purpose language | Technical English messages | Reports invalid characters before running |
-| Thonny | Python IDE for beginners | Includes an Assistant; translated interface | Child-focused workflow not reviewed |
-| Mu Editor (**no longer maintained**) | Editor for beginners | Not reviewed | Child-focused workflow not reviewed |
-| friendly-traceback | Error-explanation library | Explains errors in several languages | Explained a full-width bracket in English (version 0.7.61, our test) |
-| Bit Arrow | Browser-based learning environment with Python | Gives advice with errors and marks the location | Not reviewed |
-| mBlock 5 | Block and Python coding for children | Not reviewed | Not reviewed |
-| BlockPy | Web-based block and text Python | Guided feedback | Not reviewed |
-| Monaca Education | School programming environment; Python runs on Brython | Not reviewed | Not reviewed |
-| CS++ | Courses and browser-based IDEs | AI tutor and grading features | Not reviewed |
-| CodeAI (formerly Code.org) | K–12 computer science and AI education | Not reviewed | Not reviewed |
-| **PycoBuddy (Phase 1)** | **EFL/ESL children, ages 8–12** | **Kid-friendly cards in English, Traditional Chinese and Japanese** | **Finds supported characters together; fixes after confirmation** |
+| Comparison area | Standard Python / IDLE | Thonny | Mu Editor | friendly-traceback | BlockPy | PycoBuddy (Project 123 Phase 1 Demo) |
+|---|---|---|---|---|---|---|
+| **Main role / audience** | General-purpose Python and bundled editor | Beginner-oriented Python IDE | Simple Python editor for learners and educators; the PDF notes “no longer maintained” | Error-explanation library for learners and developers | Browser-based block/text Python learning environment | EFL/ESL children learning text-based Python, particularly ages 8–12 |
+| **Python learning or editing** | Yes | Yes | Yes | Integrates with Python workflows; it is a library rather than a complete IDE | Yes | Phase 1 prototype provides a desktop Python workflow |
+| **Multilingual beginner support** | Interpreter diagnostics are technical; editor/interface localization is separate | Multi-language UI interface; error messages are still in English | Multi-language UI interface; error messages are still in English | Limited error-message explanation languages; the PDF says no East-Asian languages | Depends on the course and implementation; the PDF notes that other language courses could not be viewed | Kid-Friendly English, Traditional Chinese, and Japanese explanation packs are part of the Phase 1 prototype record |
+| **Python error guidance** | Reports syntax errors and exceptions, including source-location information in English. Only catches the first error | Includes an Assistant with limited explanation in English, but not kid-friendly. Only catches the first error | Check button only catches the first error, with multilingual error explanation, but not kid-friendly | Aims to provide more understandable explanations for Python exceptions and syntax errors, but only catches the first error and is not kid-friendly | Provides limited explanation in English, but not kid-friendly. Only catches the first error | Code Detective provides structured, beginner-focused explanations for selected errors and preserves access to Python’s technical wording |
+| **CJK full-width input scan before execution** | No dedicated built-in IME-aware pre-run scan. Python itself rejects invalid full-width input and reports syntax errors, but provides no explanation or suggested fixes | No dedicated CJK full-width pre-run scan, and no explanation or suggested fixes for invalid full-width inputs | No dedicated CJK full-width pre-run scan, and no explanation or suggested fixes for invalid full-width inputs | Friendly explanation does not appear if a syntax error occurs, including invalid full-width inputs; access from Terminal returns limited explanation and no fixes | Catches invalid full-width input, but provides no explanation | IME Detective scans supported suspicious full-width characters before execution, reports their locations, and offers fixes after learner confirmation |
