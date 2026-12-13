@@ -8,6 +8,41 @@ Making text-based Python more accessible for EFL / ESL children
 
 **PycoBuddy** is a child-friendly Python environment designed for learners aged 8–12 who speak English as an additional language. Transitioning from block-based coding to text-based Python often stalls when students hit unfamiliar English error messages or silent bugs caused by CJK (Chinese/Japanese) input methods. PycoBuddy removes these language and keyboard barriers at the moment they occur without altering standard Python syntax.
 
+## Requirements
+- Windows 10/11, Python 3.10+ with tcl/tk (the normal python.org installer).
+  
+## Installation and Usage
+Two ways:
+### A. Download packaged PyInstaller application in GitHub Releases (recommended)
+
+1. Go to "PycoBuddy executable app", download PycobuddyDemo.zip and unzip the file
+2. Double-click PycoBuddyDemo.exe to start the app (*Windows may block the .exe file since there's no author, just continue*)
+
+### B. Download repo ZIP file and unzip
+
+1. **Create and activate a virtual environment (optional):**
+   (use Terminal, not PowerShell)
+   ```bash
+   python -m venv venv
+   # On Windows:
+   venv\Scripts\activate
+   # On macOS/Linux:
+   source venv/bin/activate
+   ```
+
+2. **Install required dependencies: (optional)**
+   (Only installs pytest, execute unit test with python -m pytest)
+   ```bash
+   pip install -r requirements.txt
+   ```
+   
+3. **Run the application with the following command:**
+  (Open Terminal at the root directory)
+  ```bash
+  python -m app_tk
+  ```
+
+
 ## The Problem: Python Learning Has More Than One Language Barrier
 
 Moving from visual, block-based programming to writing real Python is a major step for young learners. For children aged **8–12 who are learning English as an additional language**, that transition can involve several challenges at once:
