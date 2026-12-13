@@ -1,8 +1,12 @@
-# Pycobuddy
+# PycoBuddy - Code Without Language Barriers
+
+Making text-based Python more accessible for EFL / ESL children
 
 > **Blind Spot Hackathon 2026 Submission**  
 > **Target Zone:** Languages Software Forgot  
 > **Kickoff phrase:** After the headlines.
+
+**PycoBuddy** is a child-friendly Python environment designed for learners aged 8–12 who speak English as an additional language. Transitioning from block-based coding to text-based Python often stalls when students hit unfamiliar English error messages or silent bugs caused by CJK (Chinese/Japanese) input methods. PycoBuddy removes these language and keyboard barriers at the moment they occur without altering standard Python syntax.
 
 ## The Problem: Python Learning Has More Than One Language Barrier
 
@@ -11,6 +15,12 @@ Moving from visual, block-based programming to writing real Python is a major st
 - understanding programming logic and strict text syntax;
 - interpreting English-language tutorials, terminology and error messages;
 - recognizing input-related mistakes, such as full-width spaces or punctuation entered through Chinese or Japanese input methods.
+
+## Key Features of PycoBuddy
+- **Code Detective:** Translates standard Python tracebacks into simple, age-appropriate explanations that show what went wrong, where to look, and how to fix it—without relying on generative AI, as children under 12 are restricted from and unsuitable for using generative AI tools.
+*(The initial error categories are: SyntaxError, IndentationError, NameError, TypeError, ValueError, IndexError, KeyError, ZeroDivisionError)*
+- **IME Detective:** Detects accidental full-width spaces and punctuation from CJK keyboards, highlights their exact locations, and lets learners review suggested fixes rather than silently auto-correcting their code.
+- **Multilingual Support:** Launches with Traditional Chinese, Japanese, and Kid-Friendly English explanations while keeping Python keywords untouched.
 
 ## What the Research Shows
 
@@ -38,8 +48,6 @@ Together, these sources support the relevance of the problem PycoBuddy addresses
 PycoBuddy's focus is child-friendly explanations in three language options, finding supported characters together, and learner-confirmed correction. 
 For IME, Python 3.12 already rejects many full-width characters before running a program and names the character, in English, one error at a time. But it does not explain or provide fixes.
 
-"Not reviewed" means we did not check the feature. It does not mean the product lacks it.
-
 | Comparison area | Standard Python / IDLE | Thonny | Mu Editor | friendly-traceback | BlockPy | PycoBuddy (Phase 1 Demo) |
 |---|---|---|---|---|---|---|
 | **Main role / audience** | General-purpose Python and bundled editor | Beginner-oriented Python IDE | Simple Python editor for learners and educators; the PDF notes “no longer maintained” | Error-explanation library for learners and developers | Browser-based block/text Python learning environment | EFL/ESL children learning text-based Python, particularly ages 8–12 |
@@ -47,3 +55,18 @@ For IME, Python 3.12 already rejects many full-width characters before running a
 | **Multilingual beginner support** | Interpreter diagnostics are technical; editor/interface localization is separate | Multi-language UI interface; error messages are still in English | Multi-language UI interface; error messages are still in English | Limited error-message explanation languages; the PDF says no East-Asian languages | Depends on the course and implementation; the PDF notes that other language courses could not be viewed | Kid-Friendly English, Traditional Chinese, and Japanese explanation packs are part of the Phase 1 prototype record |
 | **Python error guidance** | Reports syntax errors and exceptions, including source-location information in English. Only catches the first error | Includes an Assistant with limited explanation in English, but not kid-friendly. Only catches the first error | Check button only catches the first error, with multilingual error explanation, but not kid-friendly | Aims to provide more understandable explanations for Python exceptions and syntax errors, but only catches the first error and is not kid-friendly | Provides limited explanation in English, but not kid-friendly. Only catches the first error | Code Detective provides structured, beginner-focused explanations for selected errors and preserves access to Python’s technical wording |
 | **CJK full-width input scan before execution** | No dedicated built-in IME-aware pre-run scan. Python itself rejects invalid full-width input and reports syntax errors, but provides no explanation or suggested fixes | No dedicated CJK full-width pre-run scan, and no explanation or suggested fixes for invalid full-width inputs | No dedicated CJK full-width pre-run scan, and no explanation or suggested fixes for invalid full-width inputs | Friendly explanation does not appear if a syntax error occurs, including invalid full-width inputs; access from Terminal returns limited explanation and no fixes | Catches invalid full-width input, but provides no explanation | IME Detective scans supported suspicious full-width characters before execution, reports their locations, and offers fixes after learner confirmation |
+
+## Beyond the Hackathon: The PycoBuddy Vision
+The hackathon prototype is just the starting point. Because children learn across different hardware—from desktops and laptops to other Python-capable devices, sometimes alongside an Edge AI Hub in classrooms—PycoBuddy will evolve into a free, standalone, cross-device Python learning and development environment. It is built so kids can practice Python independently, debug their own code, and build personal projects without requiring an account, an LMS, specific hardware, or an internet connection for core offline workflows.
+
+### Planned Architecture
+- **Shared functionality core:** Decouples core features—such as error explanations, localization, input detection, and debugging logic—from the UI and execution layer.
+- **Device-tailored interfaces & runtimes:** Pairs form-factor-appropriate UIs with standard Python runtime and platform integrations across compatible OSes and hardware (including Edge AI Hub environments where supported).
+- **Offline-first execution:** Runs locally whenever the host device and runtime permit.
+
+### Longer-Term Roadmap
+- Expanded multilingual error explanations and expression-level debugging
+- Context-aware IME detection and correction
+- Variable inspection and execution history
+- Project and file management
+- Extensible learning and coding modes
