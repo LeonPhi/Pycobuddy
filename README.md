@@ -1,7 +1,8 @@
-# Kickoff phrase: After the headlines.
+# Pycobuddy
 
 > **Blind Spot Hackathon 2026 Submission**  
-> **Target Zone:** Languages Software Forgot  
+> **Target Zone:** Languages Software Forgot
+> **Kickoff phrase:** After the headlines.
 
 ## The Problem: Python Learning Has More Than One Language Barrier
 
