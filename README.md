@@ -37,7 +37,7 @@ For IME, Python 3.12 already rejects many full-width characters before running a
 
 "Not reviewed" means we did not check the feature. It does not mean the product lacks it.
 
-| Comparison area | Standard Python / IDLE | Thonny | Mu Editor | friendly-traceback | BlockPy | PycoBuddy (Project 123 Phase 1 Demo) |
+| Comparison area | Standard Python / IDLE | Thonny | Mu Editor | friendly-traceback | BlockPy | PycoBuddy (Phase 1 Demo) |
 |---|---|---|---|---|---|---|
 | **Main role / audience** | General-purpose Python and bundled editor | Beginner-oriented Python IDE | Simple Python editor for learners and educators; the PDF notes “no longer maintained” | Error-explanation library for learners and developers | Browser-based block/text Python learning environment | EFL/ESL children learning text-based Python, particularly ages 8–12 |
 | **Python learning or editing** | Yes | Yes | Yes | Integrates with Python workflows; it is a library rather than a complete IDE | Yes | Phase 1 prototype provides a desktop Python workflow |
